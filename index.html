@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dbobo! Kota House — The Home of Loaded Kotas | Johannesburg</title>
+  <meta name="description" content="Premium South African kota sandwiches in Johannesburg. Loaded fillings, township flavor, cinematic energy. Order via WhatsApp or visit us on Mphatlatsale Street." />
+  <meta name="keywords" content="Kota restaurant Johannesburg, best kota near me, township street food, premium kota, loaded kota sandwiches, fast food Johannesburg, Dbobo Kota House" />
+  <meta name="author" content="Dbobo! Kota House" />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Dbobo! Kota House — The Home of Loaded Kotas" />
+  <meta property="og:description" content="Luxury township street food meets premium nightlife. Loaded kotas, fries & more in Johannesburg." />
+  <meta property="og:image" content="hero-kota.jpg" />
+  <meta property="og:locale" content="en_ZA" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dbobo! Kota House — The Home of Loaded Kotas" />
+  <meta name="twitter:description" content="Premium kotas, loaded fries & cinematic township energy in Johannesburg." />
+  <meta name="twitter:image" content="hero-kota.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="hero-kota.jpg" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Local business schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Dbobo! Kota House",
+    "image": "hero-kota.jpg",
+    "servesCuisine": ["South African", "Street Food", "Kota"],
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Mphatlatsale Street",
+      "addressLocality": "Johannesburg",
+      "addressCountry": "ZA"
+    },
+    "telephone": "+27 00 000 0000",
+    "url": "https://dbobokotahouse.co.za"
+  }
+  </script>
+</head>
+<body>
+  <!-- Loader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__ring"></div>
+    <div class="preloader__brand">DBOBO!</div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor cursor--dot" id="cursorDot"></div>
+
+  <!-- Ambient glows -->
+  <div class="ambient">
+    <span class="ambient__orb ambient__orb--orange"></span>
+    <span class="ambient__orb ambient__orb--gold"></span>
+    <span class="ambient__orb ambient__orb--amber"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand">
+        <span class="nav__logo">D!</span>
+        <span class="nav__name">DBOBO! <em>Kota House</em></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Visit</a>
+      </nav>
+      <a href="https://wa.me/27000000000?text=Hi%20Dbobo!%20I%27d%20like%20to%20order" class="btn btn--ghost nav__cta" target="_blank" rel="noopener">Order on WhatsApp</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="hero-kota.jpg" alt="Loaded Dbobo signature kota with cheese, chips and russian sausage" class="hero__img" />
+      <div class="hero__vignette"></div>
+      <div class="hero__grid"></div>
+    </div>
+
+    <div class="hero__content">
+      <span class="eyebrow reveal">EST. JOHANNESBURG · MPHATLATSALE ST.</span>
+      <h1 class="hero__title reveal">
+        <span class="line">THE HOME</span>
+        <span class="line">OF <em>LOADED</em></span>
+        <span class="line glow">KOTAS</span>
+      </h1>
+      <p class="hero__sub reveal">Township flavor reimagined. Quarter loaves stacked sky-high with melted cheese, golden chips and unapologetic kasi soul — served with cinematic energy.</p>
+      <div class="hero__cta reveal">
+        <a href="https://wa.me/27000000000" target="_blank" rel="noopener" class="btn btn--primary" data-magnet>
+          <span>Order Now</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#menu" class="btn btn--ghost" data-magnet>View Menu</a>
+      </div>
+
+      <!-- Floating food cards -->
+      <div class="float-cards" aria-hidden="true">
+        <div class="float-card float-card--1">
+          <img src="kota-cheese.jpg" alt="" />
+          <span>Cheese Bomb</span>
+        </div>
+        <div class="float-card float-card--2">
+          <img src="loaded-fries.jpg" alt="" />
+          <span>Loaded Fries</span>
+        </div>
+        <div class="float-card float-card--3">
+          <img src="kota-spicy.jpg" alt="" />
+          <span>Spicy Street</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-ind" aria-label="Scroll down">
+      <span class="scroll-ind__line"></span>
+      <span class="scroll-ind__txt">SCROLL</span>
+    </a>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>LOADED KOTAS</span><i>✦</i><span>KASI ENERGY</span><i>✦</i><span>FRESH DAILY</span><i>✦</i><span>JOZI MADE</span><i>✦</i><span>LOADED KOTAS</span><i>✦</i><span>KASI ENERGY</span><i>✦</i><span>FRESH DAILY</span><i>✦</i><span>JOZI MADE</span><i>✦</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__media">
+        <div class="about__img about__img--1 parallax" data-speed="0.15">
+          <img src="about-1.jpg" alt="Township street food scene at night in Johannesburg" loading="lazy" />
+        </div>
+        <div class="about__img about__img--2 parallax" data-speed="-0.1">
+          <img src="about-2.jpg" alt="Hands assembling a premium kota sandwich" loading="lazy" />
+        </div>
+        <div class="about__badge glass reveal">
+          <strong>10+ YRS</strong>
+          <span>Kasi craft, perfected.</span>
+        </div>
+      </div>
+
+      <div class="about__copy">
+        <span class="eyebrow reveal">OUR STORY</span>
+        <h2 class="reveal">From the <em>township</em>, plated like a <span class="glow">flagship</span>.</h2>
+        <p class="reveal">Dbobo! was born on Mphatlatsale Street with one belief — that a kota is more than a meal. It's a movement. A flag for kasi culture, stacked between two crusts of fresh bread and finished with the kind of cheese-pull that stops traffic.</p>
+        <p class="reveal">We took the loaded sandwich the streets raised us on and re-engineered it for the cinematic age: premium ingredients, bold composition, and a vibe that hits like a beat drop.</p>
+
+        <div class="about__stats">
+          <div class="glass stat reveal">
+            <strong data-count="40000">0</strong>
+            <span>Kotas served</span>
+          </div>
+          <div class="glass stat reveal">
+            <strong data-count="12">0</strong>
+            <span>Signature builds</span>
+          </div>
+          <div class="glass stat reveal">
+            <strong data-count="100" data-suffix="%">0</strong>
+            <span>Kasi soul</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow reveal">SIGNATURE BUILDS</span>
+        <h2 class="reveal">The <em>Heavyweights</em>.</h2>
+        <p class="reveal">Five drops engineered for maximum flavor and full-volume satisfaction.</p>
+      </div>
+
+      <div class="menu__grid">
+        <article class="card tilt reveal">
+          <div class="card__media"><img src="kota-signature.jpg" alt="Signature Dbobo kota" loading="lazy" /></div>
+          <div class="card__body">
+            <span class="card__tag">SIGNATURE</span>
+            <h3>The Dbobo OG</h3>
+            <p>Quarter loaf, russian, polony, slap chips, atchar, melted cheddar, secret sauce.</p>
+            <div class="card__foot"><span class="price">R75</span><a class="card__btn" href="https://wa.me/27000000000">Order →</a></div>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <div class="card__media"><img src="kota-cheese.jpg" alt="Cheese loaded kota" loading="lazy" /></div>
+          <div class="card__body">
+            <span class="card__tag">CHEESE</span>
+            <h3>Triple Cheese Bomb</h3>
+            <p>Triple-melted cheddar, mozzarella & gouda, polony, beef bacon, golden chips.</p>
+            <div class="card__foot"><span class="price">R95</span><a class="card__btn" href="https://wa.me/27000000000">Order →</a></div>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <div class="card__media"><img src="kota-spicy.jpg" alt="Spicy peri-peri kota" loading="lazy" /></div>
+          <div class="card__body">
+            <span class="card__tag card__tag--hot">SPICY</span>
+            <h3>Street Inferno</h3>
+            <p>Peri-peri sauce, jalapeños, smoked vienna, melted mozzarella, fire chip dust.</p>
+            <div class="card__foot"><span class="price">R85</span><a class="card__btn" href="https://wa.me/27000000000">Order →</a></div>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <div class="card__media"><img src="loaded-fries.jpg" alt="Loaded fries combo" loading="lazy" /></div>
+          <div class="card__body">
+            <span class="card__tag">COMBO</span>
+            <h3>Loaded Fries Combo</h3>
+            <p>Hand-cut chips drowned in cheese sauce, beef strips, crispy onions & sour cream.</p>
+            <div class="card__foot"><span class="price">R65</span><a class="card__btn" href="https://wa.me/27000000000">Order →</a></div>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <div class="card__media"><img src="drinks.jpg" alt="Cold drinks selection" loading="lazy" /></div>
+          <div class="card__body">
+            <span class="card__tag">DRINKS</span>
+            <h3>Iced Sodas & Shakes</h3>
+            <p>Cold-snap sodas, thick milkshakes and house iced tea — pulled straight from the chiller.</p>
+            <div class="card__foot"><span class="price">from R20</span><a class="card__btn" href="https://wa.me/27000000000">Order →</a></div>
+          </div>
+        </article>
+
+        <article class="card card--cta reveal">
+          <div class="card__cta">
+            <h3>Full menu on WhatsApp</h3>
+            <p>Tap below for daily specials & combo drops.</p>
+            <a class="btn btn--primary" href="https://wa.me/27000000000" target="_blank" rel="noopener">Open WhatsApp</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="exp" id="experience">
+    <div class="exp__parallax" style="background-image:url('about-1.jpg')"></div>
+    <div class="exp__overlay"></div>
+    <div class="container exp__content">
+      <span class="eyebrow reveal">THE EXPERIENCE</span>
+      <h2 class="reveal">More than food. <em>It's a frequency.</em></h2>
+
+      <div class="exp__grid">
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">⚡</div>
+          <h4>Fast Service</h4>
+          <p>From counter to bite in under 5 minutes. No waiting, just flavor.</p>
+        </div>
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">🔥</div>
+          <h4>Authentic Flavor</h4>
+          <p>Township roots, modern technique. Recipes passed through generations.</p>
+        </div>
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">🥖</div>
+          <h4>Fresh Daily</h4>
+          <p>Bread baked that morning. Chips cut on-site. Cheese melted to order.</p>
+        </div>
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">🌃</div>
+          <h4>Urban Atmosphere</h4>
+          <p>Neon-lit interiors, kasi beats and a community pulse you can feel.</p>
+        </div>
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">🤝</div>
+          <h4>Community Culture</h4>
+          <p>Built by the kasi, for the kasi. We feed our people and lift our streets.</p>
+        </div>
+        <div class="glass exp__card reveal">
+          <div class="exp__icon">✨</div>
+          <h4>Premium Touch</h4>
+          <p>Plated to share. Lit to film. Made for the moment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow reveal">GALLERY</span>
+        <h2 class="reveal">Shot for the <em>feed</em>.</h2>
+      </div>
+      <div class="masonry">
+        <figure class="masonry__item reveal" data-full="gallery-1.jpg"><img src="gallery-1.jpg" alt="Plated kota dish" loading="lazy"/></figure>
+        <figure class="masonry__item reveal" data-full="gallery-2.jpg"><img src="gallery-2.jpg" alt="Crispy hand-cut chips" loading="lazy"/></figure>
+        <figure class="masonry__item reveal" data-full="gallery-3.jpg"><img src="gallery-3.jpg" alt="Customers enjoying street food at night" loading="lazy"/></figure>
+        <figure class="masonry__item reveal" data-full="gallery-4.jpg"><img src="gallery-4.jpg" alt="Cross section of loaded kota" loading="lazy"/></figure>
+        <figure class="masonry__item reveal" data-full="gallery-5.jpg"><img src="gallery-5.jpg" alt="Burger fries and sauces flat lay" loading="lazy"/></figure>
+        <figure class="masonry__item reveal" data-full="gallery-6.jpg"><img src="gallery-6.jpg" alt="Neon street sign" loading="lazy"/></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testi" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow reveal">VOICES OF THE STREETS</span>
+        <h2 class="reveal">What the <em>kasi</em> says.</h2>
+      </div>
+
+      <div class="testi__carousel" id="testiCarousel">
+        <div class="testi__track" id="testiTrack">
+          <article class="glass testi__card">
+            <div class="stars">★★★★★</div>
+            <p>"This isn't a kota — it's a whole experience. The cheese pull alone is worth the trip across Jozi."</p>
+            <footer><strong>Lerato M.</strong><span>Soweto</span></footer>
+          </article>
+          <article class="glass testi__card">
+            <div class="stars">★★★★★</div>
+            <p>"Dbobo! turned my Friday nights upside down. The Street Inferno is unreal — fire, but balanced."</p>
+            <footer><strong>Sipho N.</strong><span>Braamfontein</span></footer>
+          </article>
+          <article class="glass testi__card">
+            <div class="stars">★★★★★</div>
+            <p>"Premium feel, kasi heart. They got the vibe right — neon, music, and food that hits hard."</p>
+            <footer><strong>Naledi T.</strong><span>Sandton</span></footer>
+          </article>
+          <article class="glass testi__card">
+            <div class="stars">★★★★★</div>
+            <p>"Best loaded fries in JHB, no debate. I bring everyone here. They never leave disappointed."</p>
+            <footer><strong>Kabelo D.</strong><span>Maboneng</span></footer>
+          </article>
+        </div>
+        <div class="testi__nav">
+          <button class="testi__btn" id="testiPrev" aria-label="Previous">‹</button>
+          <div class="testi__dots" id="testiDots"></div>
+          <button class="testi__btn" id="testiNext" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container faq__wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">FAQ</span>
+        <h2 class="reveal">Answers, <em>quick</em>.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item reveal"><summary>Where are you located?<i>+</i></summary><p>Mphatlatsale Street, Johannesburg. Look for the orange glow.</p></details>
+        <details class="faq__item reveal"><summary>Do you deliver?<i>+</i></summary><p>Yes — order via WhatsApp and we'll connect you with our delivery partners across Johannesburg.</p></details>
+        <details class="faq__item reveal"><summary>What are your hours?<i>+</i></summary><p>Mon–Thu 11:00–22:00 · Fri–Sat 11:00–02:00 · Sun 12:00–21:00.</p></details>
+        <details class="faq__item reveal"><summary>Do you cater for events?<i>+</i></summary><p>Absolutely. Drop us a message on WhatsApp with your numbers and date.</p></details>
+        <details class="faq__item reveal"><summary>Vegetarian options?<i>+</i></summary><p>Yes — our Cheese Bomb and Loaded Fries can be built fully vegetarian.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <span class="eyebrow reveal">VISIT US</span>
+        <h2 class="reveal">Pull up. <em>Plug in.</em></h2>
+        <ul class="contact__list reveal">
+          <li><span>📍</span><div><strong>Address</strong><p>Mphatlatsale Street, Johannesburg, ZA</p></div></li>
+          <li><span>📞</span><div><strong>Phone</strong><p>+27 00 000 0000</p></div></li>
+          <li><span>🕒</span><div><strong>Hours</strong><p>Mon–Sun · 11:00 — Late</p></div></li>
+          <li><span>💬</span><div><strong>WhatsApp Orders</strong><p><a href="https://wa.me/27000000000" target="_blank" rel="noopener">Tap to order →</a></p></div></li>
+        </ul>
+        <div class="contact__map glass reveal">
+          <iframe title="Dbobo location map" src="https://www.openstreetmap.org/export/embed.html?bbox=27.95%2C-26.30%2C28.10%2C-26.15&layer=mapnik" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <form class="contact__form glass reveal" onsubmit="event.preventDefault(); this.querySelector('.form-success').classList.add('show');">
+        <h3>Drop a message</h3>
+        <label><span>Name</span><input type="text" required placeholder="Your name" /></label>
+        <label><span>Email</span><input type="email" required placeholder="you@email.com" /></label>
+        <label><span>Message</span><textarea rows="4" required placeholder="What's on your plate?"></textarea></label>
+        <button type="submit" class="btn btn--primary">Send Message</button>
+        <div class="form-success">✓ Message sent. We'll be in touch.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__divider"></div>
+    <div class="container footer__grid">
+      <div>
+        <div class="footer__brand">DBOBO! <em>Kota House</em></div>
+        <p>Luxury township street food. Made in Johannesburg, served to the world.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <a href="#about">Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <strong>Follow</strong>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+        <a href="https://wa.me/27000000000">WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© <span id="year"></span> Dbobo! Kota House — All rights reserved.</span>
+      <span>Crafted with kasi soul.</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" alt="" />
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
